@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viral Hook Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Space+Grotesk:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/viral-hook-generator/style.css" />
+</head>
+
+<body>
+    <main class="shell">
+        <section class="panel">
+            <header class="hero">
+                <h1>Viral Hook Generator</h1>
+                <p>Generate attention-grabbing opening lines that stop the scroll.</p>
+            </header>
+            <form id="hook-form" class="form-grid">
+                <div class="field span-2">
+                    <label for="topic">What's your content about? (Topic)*</label>
+                    <input id="topic" type="text"
+                        placeholder="e.g., how to grow on instagram, minimalist lifestyle, coding tips" required />
+                </div>
+
+                <div class="field">
+                    <label for="platform">Platform*</label>
+                    <select id="platform" required>
+                        <option value="TikTok">TikTok</option>
+                        <option value="Instagram Reels">Instagram Reels</option>
+                        <option value="YouTube Shorts">YouTube Shorts</option>
+                        <option value="LinkedIn">LinkedIn</option>
+                        <option value="X (Twitter)">X (Twitter)</option>
+                        <option value="Threads">Threads</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="audience">Audience Niche</label>
+                    <input id="audience" type="text" placeholder="e.g., Content Creators, Tech Enthusiasts" />
+                </div>
+
+                <div class="field">
+                    <label for="language">Language</label>
+                    <input id="language" type="text" placeholder="English" />
+                </div>
+
+                <div class="actions span-2">
+                    <button type="submit" id="generate-btn">Generate Hooks</button>
+                    <button type="button" id="regenerate-btn" disabled>Regenerate</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel output">
+            <div class="output-header">
+                <h2>Your Viral Hooks</h2>
+                <div class="meta">
+                    <span id="hook-count">0 hooks</span>
+                </div>
+            </div>
+            <div id="result" class="result">Your generated hooks will appear here as a list.</div>
+            <div id="status" class="status"></div>
+        </section>
+    </main>
+
+    <script src="/viral-hook-generator/script.js"></script>
+</body>
+
+</html>
